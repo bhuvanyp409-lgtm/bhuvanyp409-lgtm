@@ -1,4 +1,4 @@
-[![Bhuvan P. — Java backend development. Java foundations, backend goals, and engineering interests.](./profile-overview.svg)](#about-my-work)
+[![Bhuvan P. — Java backend development. About me, tech stack, focus and goals, and current learning.](./profile-overview.svg)](#about-my-work)
 
 ## Featured Projects
 
@@ -29,8 +29,8 @@
 
 ## About my work
 
-I’m **Bhuvan P.**, a BE Computer Science Engineering student pursuing Java backend development. My [Java practice repo](https://github.com/bhuvanyp409-lgtm/practicejava) covers classes and interfaces, exception handling, sorting, trees, heaps, and graph traversal.
+I’m **Bhuvan P.**, a computer science undergraduate and aspiring Java backend developer. My [Java Practice repository](https://github.com/bhuvanyp409-lgtm/practicejava) covers classes and interfaces, exception handling, sorting, trees, heaps, and graph traversal.
 
-- **Java foundations.** Core Java, object-oriented programming, and data structures. I use Git and GitHub to track my work.
-- **Backend learning focus.** Spring Boot REST APIs, PostgreSQL and SQL, persistence with Spring Data JPA and Hibernate, and authentication with Spring Security and JWT. I plan to use Maven, Postman, JUnit, and Mockito in backend projects.
+- **Currently learning.** Core Java, object-oriented programming, data structures, and problem solving. I use Git, GitHub, and VS Code in my practice.
+- **Backend goals.** Build REST APIs with Spring Boot and Spring MVC, use PostgreSQL and SQL with Spring Data JPA and Hibernate, and add authentication with Spring Security and JWT. Maven, Postman, JUnit, and Mockito are part of that learning plan.
 - **Engineering interests.** Cloud and DevOps, microservices, system design, and AI integration with Spring AI, retrieval-augmented generation (RAG), the Model Context Protocol (MCP), and agentic AI.

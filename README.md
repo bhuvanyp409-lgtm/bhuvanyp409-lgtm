@@ -1,4 +1,4 @@
-[![Bhuvan P. — Java Backend Development. Currently in Phase 1: core Java, OOP, data structures, and problem solving. Phase 3 target: Spring Boot REST APIs, PostgreSQL, Spring Data JPA, Hibernate, Spring Security, and testing.](./profile-overview.svg)](#about-this-roadmap)
+[![Bhuvan P. — Java backend development. Java foundations, backend goals, and engineering interests.](./profile-overview.svg)](#about-my-work)
 
 ## Featured Projects
 
@@ -27,10 +27,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-142135?style=flat-square&logo=github&logoColor=70B9FF)](https://github.com/bhuvanyp409-lgtm)
 [![Email](https://img.shields.io/badge/Email-142135?style=flat-square&logo=gmail&logoColor=70B9FF)](mailto:bhuvanyp409@gmail.com)
 
-## About this roadmap
+## About my work
 
 I’m **Bhuvan P.**, a BE Computer Science Engineering student pursuing Java backend development. My [Java practice repo](https://github.com/bhuvanyp409-lgtm/practicejava) covers classes and interfaces, exception handling, sorting, trees, heaps, and graph traversal.
 
-- **Currently learning · Phase 1.** Core Java, OOP, data structures, and problem solving in VS Code. I use Git and GitHub to track my practice.
-- **Phase 2–3 goals.** Advanced Java, Spring Boot REST APIs, Spring Data JPA and Hibernate, PostgreSQL and SQL, Spring Security and JWT, plus Maven, Postman, JUnit, and Mockito.
-- **Later roadmap.** Cloud/DevOps, microservices, system design, and AI integration with Spring AI, retrieval-augmented generation (RAG), the Model Context Protocol (MCP), and agentic AI.
+- **Java foundations.** Core Java, object-oriented programming, and data structures. I use Git and GitHub to track my work.
+- **Backend learning focus.** Spring Boot REST APIs, PostgreSQL and SQL, persistence with Spring Data JPA and Hibernate, and authentication with Spring Security and JWT. I plan to use Maven, Postman, JUnit, and Mockito in backend projects.
+- **Engineering interests.** Cloud and DevOps, microservices, system design, and AI integration with Spring AI, retrieval-augmented generation (RAG), the Model Context Protocol (MCP), and agentic AI.

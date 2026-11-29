@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="776" viewBox="0 0 1120 776" role="img" aria-labelledby="title desc">
   <title id="title">Bhuvan P. — Java Backend Development</title>
-  <desc id="desc">A dark portfolio overview showing Bhuvan’s Phase 1 Java practice, Phase 3 backend goals, and future cloud and AI roadmap.</desc>
+  <desc id="desc">Bhuvan’s Java foundations, backend learning focus, and interests in cloud and AI integration.</desc>
   <defs>
     <linearGradient id="hero" x2="1" y2="1">
       <stop stop-color="#0c1422"/><stop offset="1" stop-color="#1b304b"/>
@@ -27,7 +27,7 @@
   <rect x="31" y="39" width="7" height="85" rx="3.5" fill="#56aaf8"/>
   <text x="55" y="83" class="name">Bhuvan P.</text>
   <text x="57" y="125" class="role">Java Backend Development</text>
-  <text x="57" y="160" class="intro">Learning to build reliable Java services and REST APIs.</text>
+  <text x="57" y="160" class="intro">Focused on Java services, REST APIs, and data.</text>
   <text x="57" y="198" class="meta">Mysore, India  ·  BE CSE (VTU, 2027)  ·  @bhuvanyp409-lgtm</text>
   <path d="M626 182l81-42 30 10 83-72 67 53 27-21 68 43 65-18 65 36M703 181l85-37 23 11 43-31 50 42 32-12 33 24" stroke="url(#ridge)" stroke-width="3" fill="none" stroke-linejoin="round"/>
   <path d="M868 78h216v114H868z" fill="url(#dots)" opacity=".65"/>
@@ -42,35 +42,34 @@
   <path d="M43 299H522" stroke="#405a76"/>
   <text x="43" y="330" class="body">I’m a BE Computer Science Engineering</text>
   <text x="43" y="359" class="body">student focused on Java backend development.</text>
-  <text x="43" y="388" class="body">My current work is in Phase 1, where I practice</text>
-  <text x="43" y="417" class="body">object-oriented programming, data structures,</text>
-  <text x="43" y="446" class="body">and turning problem-solving ideas into Java.</text>
+  <text x="43" y="388" class="body">My Java practice covers object-oriented</text>
+  <text x="43" y="417" class="body">programming, algorithms, and data structures.</text>
+  <text x="43" y="446" class="body">I’m building toward secure REST APIs.</text>
   <g transform="translate(579 265)" fill="none" stroke="#63b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m1 7 10-6 10 6-10 6zM1 12l10 6 10-6M1 17l10 6 10-6"/></g>
   <text x="614" y="285" class="section">Java Backend Tech Stack</text>
   <path d="M579 299H1075" stroke="#405a76"/>
-  <text x="579" y="325" class="label">CURRENT PRACTICE</text>
+  <text x="579" y="325" class="label">FOUNDATIONS</text>
   <rect x="579" y="336" width="63" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="591" y="357" class="chip">Java</text>
   <rect x="652" y="336" width="62" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="664" y="357" class="chip">OOP</text>
   <rect x="724" y="336" width="48" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="736" y="357" class="chip">Git</text>
   <rect x="782" y="336" width="77" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="794" y="357" class="chip">GitHub</text>
   <rect x="869" y="336" width="85" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="881" y="357" class="chip">VS Code</text>
-  <text x="579" y="394" class="label">PHASE 3 TARGET</text>
+  <text x="579" y="394" class="label">BACKEND LEARNING FOCUS</text>
   <text x="579" y="421" class="target">Advanced Java · Spring Boot · REST APIs</text>
   <text x="579" y="448" class="target">Spring Data JPA · Hibernate · PostgreSQL · SQL</text>
   <text x="579" y="475" class="target">Spring Security · JWT · Maven · Postman</text>
   <text x="579" y="502" class="target">JUnit · Mockito</text>
   <g transform="translate(43 576)" fill="none" stroke="#63b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="10"/><circle cx="11" cy="11" r="5"/><path d="m11 11 11-10"/></g>
-  <text x="78" y="596" class="section">Focus &amp; Goals</text>
+  <text x="78" y="596" class="section">Backend Goals</text>
   <path d="M43 610H522" stroke="#405a76"/>
-  <text x="43" y="639" class="target">Next: Spring Boot APIs, data, and security.</text>
-  <text x="43" y="668" class="target">Later: Cloud/DevOps, microservices, system design,</text>
-  <text x="43" y="697" class="target">and AI integration with RAG, MCP, and agents.</text>
+  <text x="43" y="639" class="target">Build REST APIs backed by PostgreSQL.</text>
+  <text x="43" y="668" class="target">Develop practical skills in authentication</text>
+  <text x="43" y="697" class="target">and automated testing.</text>
   <g transform="translate(579 576)" fill="none" stroke="#63b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5C8 2 4 2 1 2v16c3 0 7 0 10 3 3-3 7-3 10-3V2c-3 0-7 0-10 3v16"/></g>
-  <text x="614" y="596" class="section">Currently Learning</text>
+  <text x="614" y="596" class="section">Engineering Interests</text>
   <path d="M579 610H1075" stroke="#405a76"/>
-  <text x="579" y="638" class="label">PHASE 1 · JAVA CODING FLUENCY</text>
-  <rect x="579" y="653" width="103" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="591" y="674" class="chip">Core Java</text>
-  <rect x="692" y="653" width="140" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="704" y="674" class="chip">Data structures</text>
-  <rect x="842" y="653" width="148" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="854" y="674" class="chip">Problem solving</text>
-  <text x="579" y="718" class="target">OOP, Java implementation, and DSA practice</text>
+  <rect x="579" y="630" width="143" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="591" y="651" class="chip">Cloud &amp; DevOps</text>
+  <rect x="732" y="630" width="137" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="744" y="651" class="chip">System design</text>
+  <rect x="879" y="630" width="135" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="891" y="651" class="chip">AI integration</text>
+  <text x="579" y="697" class="target">Microservices, RAG, MCP, and agentic AI</text>
 </svg>

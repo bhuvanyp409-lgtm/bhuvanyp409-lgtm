@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="142" viewBox="0 0 1120 142" role="img" aria-labelledby="title desc">
+  <title id="title">Java Practice</title>
+  <desc id="desc">Bhuvan’s Days 1–20 Java exercises covering classes, interfaces, exception handling, sorting, trees, heaps, and graphs.</desc>
+  <defs><style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .section{font-size:27px;font-weight:720;fill:#f5f8ff}
+    .body{font-size:19px;fill:#dbe8f5}
+    .chip{font-size:16px;font-weight:600;fill:#eff6ff}
+  </style></defs>
+  <rect x="0.5" y="0.5" width="1119" height="141" rx="13" fill="#121d2b" stroke="#3a5672"/>
+  <path d="M4 126V16A12 12 0 0 1 16 4" fill="none" stroke="#55acff" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(24 24)" stroke="#82c6ff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m9 2-8 8 8 8m15-16 8 8-8 8m-5-19-6 22"/>
+  </g>
+  <text x="70" y="44" class="section">Java Practice</text>
+  <text x="70" y="76" class="body">Days 1–20 of Java exercises covering OOP, exceptions, sorting, trees, heaps, and graphs.</text>
+  <rect x="70" y="94" width="60" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="82" y="115" class="chip">Java</text>
+  <rect x="140" y="94" width="60" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="152" y="115" class="chip">OOP</text>
+  <rect x="210" y="94" width="137" height="31" rx="15" fill="#182a3c" stroke="#3d658a"/><text x="222" y="115" class="chip">Data structures</text>
+  <path d="M1060 33h23m-9-8 9 8-9 8" stroke="#82c6ff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

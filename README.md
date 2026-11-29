@@ -2,7 +2,7 @@
 
 ## Featured Projects
 
-[![Java Practice — Days 1–20 of Java fundamentals and data structure exercises.](./java-practice.svg)](https://github.com/bhuvanyp409-lgtm/practicejava)
+[![Java Practice — Exercises in object-oriented programming and data structures.](./java-practice.svg)](https://github.com/bhuvanyp409-lgtm/practicejava)
 
 [Browse my public repositories](https://github.com/bhuvanyp409-lgtm?tab=repositories)
 

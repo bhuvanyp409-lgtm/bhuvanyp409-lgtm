@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="84" viewBox="0 0 550 84" role="img" aria-labelledby="t">
+  <title id="t">Email: bhuvanyp409@gmail.com</title>
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .label{font-size:22px;font-weight:710;fill:#f5f8ff}
+    .value{font-size:17px;font-weight:560;fill:#b0c4d9}
+  </style>
+  <rect x="0.5" y="0.5" width="549" height="83" rx="12" fill="#141e2b" stroke="#2c3c52"/>
+  <rect x="18" y="14" width="56" height="56" rx="12" fill="#15253a" stroke="#41698e"/>
+  <g fill="none" stroke="#82c6ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="31" y="31" width="30" height="22" rx="3"/><path d="m32 33 14 11 14-11"/></g>
+  <text x="92" y="38" class="label">Email</text>
+  <text x="92" y="62" class="value">bhuvanyp409@gmail.com</text>
+  <path d="m514 34 8 8-8 8" fill="none" stroke="#63b3ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

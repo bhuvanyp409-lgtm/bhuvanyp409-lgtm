@@ -10,4 +10,5 @@
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bhuvan-p-04775b413/) · [Email](mailto:bhuvanyp409@gmail.com)
+<a href="https://www.linkedin.com/in/bhuvan-p-04775b413/"><img src="./contact-linkedin.svg" alt="LinkedIn: linkedin.com/in/bhuvan-p-04775b413" width="49%"></a>
+<a href="mailto:bhuvanyp409@gmail.com"><img src="./contact-email.svg" alt="Email: bhuvanyp409@gmail.com" width="49%"></a>

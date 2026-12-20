@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="84" viewBox="0 0 550 84" role="img" aria-labelledby="t">
+  <title id="t">LinkedIn: linkedin.com/in/bhuvan-p-04775b413</title>
+  <style>
+    text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .label{font-size:22px;font-weight:710;fill:#f5f8ff}
+    .value{font-size:17px;font-weight:560;fill:#b0c4d9}
+  </style>
+  <rect x="0.5" y="0.5" width="549" height="83" rx="12" fill="#141e2b" stroke="#2c3c52"/>
+  <rect x="18" y="14" width="56" height="56" rx="12" fill="#15253a" stroke="#41698e"/>
+  <g fill="#82c6ff"><rect x="33" y="38" width="5" height="16" rx="1"/><circle cx="35.5" cy="31.5" r="3"/><path d="M42 38h4.6v2.2c.8-1.4 2.5-2.6 4.9-2.6 4 0 5.5 2.5 5.5 6.5V54h-5v-8.8c0-2-.6-3.3-2.4-3.3s-2.6 1.4-2.6 3.3V54h-5z"/></g>
+  <text x="92" y="38" class="label">LinkedIn</text>
+  <text x="92" y="62" class="value">linkedin.com/in/bhuvan-p-04775b413</text>
+  <path d="m514 34 8 8-8 8" fill="none" stroke="#63b3ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="840" viewBox="0 0 1120 840" role="img" aria-labelledby="title desc">
   <title id="title">Bhuvan P. — Java Backend Development</title>
-  <desc id="desc">About Bhuvan, his Java backend stack, goals, and current study topics.</desc>
+  <desc id="desc">Java backend stack, goals, and current study topics.</desc>
   <defs>
     <linearGradient id="hero" x2="1" y2="1">
       <stop stop-color="#0c1422"/><stop offset="1" stop-color="#1b304b"/>
@@ -83,11 +83,10 @@
   <text x="73" y="670" class="target">Build reliable backend applications with Java,</text>
   <text x="73" y="694" class="target">Spring Boot, and PostgreSQL.</text>
   <path d="m1 8 5 5 10-11" transform="translate(44 707)" fill="none" stroke="#8cc8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="73" y="722" class="target">Learn system design, microservices, and cloud</text>
-  <text x="73" y="746" class="target">deployment for backend services.</text>
+  <text x="73" y="722" class="target">Learn system design and microservices for</text>
+  <text x="73" y="746" class="target">scalable backend services.</text>
   <path d="m1 8 5 5 10-11" transform="translate(44 759)" fill="none" stroke="#8cc8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="73" y="774" class="target">Integrate RAG, MCP, and agentic AI into</text>
-  <text x="73" y="798" class="target">real-world applications.</text>
+  <text x="73" y="774" class="target">Deploy services with Docker, CI/CD, and AWS.</text>
   <g transform="translate(579 604)" fill="none" stroke="#63b3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5C8 2 4 2 1 2v16c3 0 7 0 10 3 3-3 7-3 10-3V2c-3 0-7 0-10 3v16"/></g>
   <text x="614" y="624" class="section">Currently Learning</text>
   <path d="M579 638H1075" stroke="#405a76"/>

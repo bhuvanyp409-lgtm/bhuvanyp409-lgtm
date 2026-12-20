@@ -1,19 +1,6 @@
-### Bhuvan P.
+<img src="./card-header.svg" alt="Bhuvan P. Aspiring Java backend developer, BE CSE VTU 2027, Mysore, India. Using: Java, Git, GitHub, IntelliJ IDEA, VS Code. Learning now: Spring Boot, Spring MVC, JPA/Hibernate, PostgreSQL, SQL, Maven, JUnit, Mockito, Postman. Next: Spring Security with JWT, Docker, GitHub Actions, AWS." width="100%">
 
-Computer science student (BE CSE, VTU, 2027) in Mysore, India. I'm learning Java backend development with Spring Boot and PostgreSQL and building projects as I go.
-
-#### Projects
-
-- **[EnergyPulse](https://github.com/bhuvanyp409-lgtm/energypulse-mini-project)**: smart-meter energy analytics in Java and Spring Boot. A REST API and Thymeleaf pages for homes and meter readings, with validation, consistent error responses and 45 JUnit and MockMvc tests. Next: PostgreSQL and JPA, forecasting, JWT security and Docker.
-- **[Java Backend Journey](https://github.com/bhuvanyp409-lgtm/java-backend-journey)**: my roadmap from core Java to Spring Boot, PostgreSQL, Docker and AWS, with the code for each step.
-- **[Java Practice](https://github.com/bhuvanyp409-lgtm/practicejava)**: 20 days of core Java and data structures: OOP, exceptions, sorting, trees, heaps and BFS/DFS.
-
-#### Tech
-
-- **Using:** Java, Git, GitHub, IntelliJ IDEA, VS Code
-- **Learning now:** Spring Boot, Spring MVC, JPA/Hibernate, PostgreSQL, SQL, Maven, JUnit, Mockito, Postman
-- **Next:** Spring Security with JWT, Docker, GitHub Actions, AWS
-
-#### Contact
-
-[LinkedIn](https://www.linkedin.com/in/bhuvan-p-04775b413/) · [bhuvanyp409@gmail.com](mailto:bhuvanyp409@gmail.com)
+<a href="https://github.com/bhuvanyp409-lgtm/energypulse-mini-project"><img src="./card-energypulse.svg" alt="EnergyPulse: smart-meter energy analytics in Spring Boot" width="49%"></a>
+<a href="https://github.com/bhuvanyp409-lgtm/java-backend-journey"><img src="./card-journey.svg" alt="Java Backend Journey: roadmap from core Java to Spring Boot, PostgreSQL, Docker and AWS" width="49%"></a>
+<a href="https://github.com/bhuvanyp409-lgtm/practicejava"><img src="./card-practice.svg" alt="Java Practice: 20 days of core Java and data structures" width="49%"></a>
+<a href="https://www.linkedin.com/in/bhuvan-p-04775b413/"><img src="./card-contact.svg" alt="Get in touch: LinkedIn and bhuvanyp409@gmail.com" width="49%"></a>

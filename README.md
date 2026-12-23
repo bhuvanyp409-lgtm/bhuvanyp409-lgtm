@@ -13,7 +13,6 @@ My current project is EnergyPulse, a smart-meter analytics app.
 ### 🚀 What I'm working on
 
 - **[EnergyPulse](https://github.com/bhuvanyp409-lgtm/energypulse-mini-project):** takes a home's smart-meter readings and shows when it uses the most power. Spring Boot, Thymeleaf, JUnit.
-- **[Java Backend Journey](https://github.com/bhuvanyp409-lgtm/java-backend-journey):** my step-by-step roadmap from core Java to Spring Boot, PostgreSQL, Docker and AWS.
 - **[Java Practice](https://github.com/bhuvanyp409-lgtm/practicejava):** 20 days of core Java and DSA: OOP, exceptions, sorting, trees, heaps and BFS/DFS.
 
 ### 🛠️ Tech stack

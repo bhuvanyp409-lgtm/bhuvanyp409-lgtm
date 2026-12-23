@@ -8,11 +8,11 @@ I'm a computer science student in Mysore, India, graduating from VTU in 2027.
 
 I started with core Java and data structures, and I'm now learning how real backend services are built: REST APIs with Spring Boot, data with PostgreSQL and JPA, and tests that keep it all working.
 
-I learn by building. Right now that's EnergyPulse, a smart-meter analytics app I add one feature to each day.
+My current project is EnergyPulse, a smart-meter analytics app.
 
 ### 🚀 What I'm working on
 
-- **[EnergyPulse](https://github.com/bhuvanyp409-lgtm/energypulse-mini-project):** REST API and web pages for homes and meter readings, with validation, error handling and 45 JUnit and MockMvc tests. Next: an energy overview with Java streams.
+- **[EnergyPulse](https://github.com/bhuvanyp409-lgtm/energypulse-mini-project):** takes a home's smart-meter readings and shows when it uses the most power. Spring Boot, Thymeleaf, JUnit.
 - **[Java Backend Journey](https://github.com/bhuvanyp409-lgtm/java-backend-journey):** my step-by-step roadmap from core Java to Spring Boot, PostgreSQL, Docker and AWS.
 - **[Java Practice](https://github.com/bhuvanyp409-lgtm/practicejava):** 20 days of core Java and DSA: OOP, exceptions, sorting, trees, heaps and BFS/DFS.
 
@@ -28,7 +28,7 @@ I learn by building. Right now that's EnergyPulse, a smart-meter analytics app I
 
 - ✅ Core Java, OOP and DSA basics: 20 days in [Java Practice](https://github.com/bhuvanyp409-lgtm/practicejava)
 - 🔄 Advanced Java: collections, streams, concurrency
-- 🔄 Spring Boot REST APIs, validation and testing: EnergyPulse, Days 1–2 done
+- 🔄 Spring Boot REST APIs, validation and testing: EnergyPulse
 - ⬜ SQL, PostgreSQL, JDBC and Spring Data JPA
 - ⬜ Spring Security with JWT, Testcontainers
 - ⬜ Docker, CI/CD with GitHub Actions, deploying to AWS
